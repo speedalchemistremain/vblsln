@@ -1,0 +1,31 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+*.log
+.env
+.env.local
+.quantum-secret
+.quantum-file-index.json
+.DS_Store
+coverage/
+.agents/evidence/
+.eng-evidence/
+.worktrees/
+.agents/**/__pycache__/
+
+# Local secrets and env files (keep the example)
+.env.*
+!.env.example
+
+# Atomic-write temp files from the file index
+*.tmp
+
+# Android build output and machine-specific SDK path
+android/.gradle/
+android/local.properties
+android/**/build/
+android/.idea/
+android/*.iml
+
+# Local service definitions (launchd etc.) carry machine-specific paths
+*.plist

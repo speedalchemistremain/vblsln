@@ -1,0 +1,22 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Keep the build context small and free of secrets and runtime data.
+node_modules
+dist
+.git
+.github
+.agents
+.claude
+.codex
+.opencode
+.worktrees
+coverage
+docs
+tests
+android
+data
+searxng
+.env
+.env.*
+*.log
+.quantum-secret
+.quantum-file-index.json
